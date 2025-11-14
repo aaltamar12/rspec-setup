@@ -1,6 +1,7 @@
+*.log
+*.swp
+.DS_Store
 coverage/
-.bundle/
 tmp/
-log/*.log
-*.gem
-.env
+.bundle/
+vendor/bundle/
