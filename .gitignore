@@ -1,0 +1,6 @@
+coverage/
+.bundle/
+tmp/
+log/*.log
+*.gem
+.env
